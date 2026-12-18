@@ -1,0 +1,6 @@
+source "/home/xjf/workspace/esp-idf-v6.0.3/components/app_update/Kconfig.projbuild"
+source "/home/xjf/workspace/esp-idf-v6.0.3/components/bootloader/Kconfig.projbuild"
+source "/home/xjf/workspace/esp-idf-v6.0.3/components/esp_app_format/Kconfig.projbuild"
+source "/home/xjf/workspace/esp-idf-v6.0.3/components/esp_rom/Kconfig.projbuild"
+source "/home/xjf/workspace/esp-idf-v6.0.3/components/esptool_py/Kconfig.projbuild"
+source "/home/xjf/workspace/esp-idf-v6.0.3/components/partition_table/Kconfig.projbuild"

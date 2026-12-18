@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "esp-idf/esp_hal_i2c",
+		"source" : "/home/xjf/workspace/esp-idf-v6.0.3/components/esp_hal_i2c"
+	}
+}

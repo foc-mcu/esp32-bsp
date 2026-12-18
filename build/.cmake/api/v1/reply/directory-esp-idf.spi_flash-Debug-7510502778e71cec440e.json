@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "esp-idf/spi_flash",
+		"source" : "/home/xjf/workspace/esp-idf-v6.0.3/components/spi_flash"
+	}
+}

@@ -1,0 +1,1 @@
+cmd='/usr/bin/cmake;-DSDKCONFIG=/home/xjf/esp/hello_world/sdkconfig;-DIDF_PATH=/home/xjf/workspace/esp-idf-v6.0.3;-DIDF_TARGET=esp32s3;-DPYTHON_DEPS_CHECKED=1;-DPYTHON=/home/xjf/.espressif/python_env/idf6.0_py3.10_env/bin/python;-DEXTRA_COMPONENT_DIRS=;-DPROJECT_SOURCE_DIR=/home/xjf/esp/hello_world;-DIGNORE_EXTRA_COMPONENT=;-DIDF_BUILD_V2=;-GNinja;<SOURCE_DIR><SOURCE_SUBDIR>'

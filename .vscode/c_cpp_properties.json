@@ -1,0 +1,29 @@
+{
+    "configurations": [
+        {
+            "name": "ESP-IDF",
+            "compileCommands": "/home/xjf/esp/hello_world/build/compile_commands.json",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "/home/xjf/esp/esp-idf/components/**",
+                "/home/xjf/esp/FOC/esp_simplefoc/**"
+            ],
+            "browse": {
+                "path": [
+                    "${workspaceFolder}",
+                    "/home/xjf/esp/esp-idf/components",
+                    "/home/xjf/esp/FOC/esp_simplefoc"
+                ],
+                "limitSymbolsToIncludedHeaders": true
+            },
+            "defines": [
+                "ESP_PLATFORM",
+                "CONFIG_IDF_TARGET_ESP32S3"
+            ],
+            "cStandard": "c11",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "linux-gcc-x64"
+        }
+    ],
+    "version": 4
+}

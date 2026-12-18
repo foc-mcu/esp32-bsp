@@ -1,0 +1,47 @@
+menu "FOC Motor Configuration"
+
+    menu "Hardware Pin Assignment"
+        config MOTOR_PIN_A
+            int "Motor Phase A PWM GPIO"
+            default 13
+            help
+                The GPIO number for Motor Phase A.
+
+        config MOTOR_PIN_B
+            int "Motor Phase B PWM GPIO"
+            default 18
+            
+        config MOTOR_PIN_C
+            int "Motor Phase C PWM GPIO"
+            default 17
+            
+        config MOTOR_PIN_EN
+            int "Motor Driver Enable GPIO"
+            default 27
+            
+        config I2C_SDA_PIN
+            int "AS5600 I2C SDA GPIO"
+            default 8
+            
+        config I2C_SCL_PIN
+            int "AS5600 I2C SCL GPIO"
+            default 9
+    endmenu
+
+    menu "Algorithm Parameters"
+        config MOTOR_POLE_PAIRS
+            int "Motor Pole Pairs"
+            default 7
+            help
+                Number of pole pairs for the brushless motor.
+
+        config PWM_FREQ_HZ
+            int "PWM Frequency (Hz)"
+            default 20000
+
+        config PWM_RESOLUTION_HZ
+            int "Timer Resolution (Hz)"
+            default 10000000
+    endmenu
+
+endmenu
