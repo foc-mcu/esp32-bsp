@@ -11,7 +11,7 @@
 |  led | LED 控制 | GPIO |
 | oled | SSD1306 128x64 | I2C |
 | as5600 | 磁编码器，12bit 角度读取 | I2C |
-| motor_driver | 直流电机驱动 | MCPWM |
+| motor_driver | 云台电机驱动 | MCPWM |
 
 ## 硬件环境
 
