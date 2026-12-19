@@ -9,7 +9,7 @@
 | 模块 | 说明 | 接口 |
 |------|------|------|
 |  led | LED 控制 | GPIO |
-| oled | SSD1306 128x64 | I2C |
+| oled | SSD1306 128x64 | SPI |
 | as5600 | 磁编码器，12bit 角度读取 | I2C |
 | motor_driver | 云台电机驱动 | MCPWM |
 
